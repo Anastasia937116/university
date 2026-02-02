@@ -19,6 +19,8 @@ public class Main {
                 .setAvgExamScore(4.6f);
 
         System.out.println(university);
+        System.out.println("----------------------------------");
         System.out.println(student);
+
     }
 }
